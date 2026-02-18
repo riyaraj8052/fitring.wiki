@@ -59,7 +59,7 @@
 <hr data-start="1751" data-end="1754">
 <h2 data-start="1756" data-end="1774">📊 Design</h2>
 <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/89fe2cd7-4195-4a8f-9149-767c6911728d" />
-<img width="341" height="194" alt="image" src="https://github.com/user-attachments/assets/6d08ced7-49ec-45ac-a227-99fc80ccbffe" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/6d08ced7-49ec-45ac-a227-99fc80ccbffe" />
 
 <h2 data-start="1756" data-end="1774">📊 Data Sources</h2>
 <h3 data-start="1776" data-end="1828">Dataset 1 – Ring Device Registration (Azure SQL)</h3>
